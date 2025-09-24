@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>My Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+</head>
+<body>
+    <!-- header  -->
+
+    
+
+<nav class="bg-white dark:bg-gray-900 fixed w-full z-20 top-0 start-0 border-b border-gray-200 dark:border-gray-600">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="logo.png" class="h-8" alt="Flowbite Logo">
+        <span class="self-center text-10 font-semibold whitespace-nowrap dark:text-white">Ubanco DeGreat Consult</span>
+    </a>
+    <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+        <button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="navbar-sticky" aria-expanded="false">
+          <span class="sr-only">Open main menu</span>
+          <svg class="w-5 h-5" aria-hidden="true" xmlns="contact.html" fill="none" viewBox="0 0 17 14">
+              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+          </svg>
+      </button>
+    </div>
+    <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
+      <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-gray-100 rounded-lg bg-gray-50 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+        <li>
+          <a href="index.html" class="block py-2 px-3 text-white bg-blue-700 rounded-sm md:bg-transparent md:text-blue-700 md:p-0 md:dark:text-blue-500" aria-current="page"><i class="bi bi-houses-fill"></i>Home</a>
+        </li>
+        <li>
+          <a href="about.html" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700"> <i class="bi bi-file-person-fill"></i>About</a>
+        </li>
+        <li>
+          <a href="service.html" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700"><i class="bi bi-tools"></i>Services</a>
+        </li>
+        <li>
+          <a href="portfolio.html" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700"><i class="bi bi-journal-richtext"></i>portfolio</a>
+        </li>
+        <li>
+            <a href="contact.html" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700"> <i class="bi bi-telephone-forward"></i>Contact</a>
+          </li>
+      </ul>
+    </div>
+    </div>
+  </nav>
+  
+   <!-- hero -->
+
+
+   <section class="bg-center bg-no-repeat bg-[url('logo.png')] bg-gray-700 bg-blend-multiply">
+    <div class="px-4 mx-auto max-w-screen-xl text-center py-24 lg:py-56">
+        <h1 class="mb-4 font-extrabold tracking-tight leading-none text-white md:text-xl  lg:text-6xl"> Our Services</h1>
+        <div class="flex flex-col space-y-4 sm:flex-row sm:justify-center sm:space-y-0">
+        </div>
+    </div>
+</section>
+
+
+
+   <!-- ,,,,,,,,,,,,,,,,,,,,, services ,,,,,,,,,,,,,,,, -->
+
+  <!-- Section 1: Web/Graphic/Interior Design -->
+  <section class="max-w-6xl mx-auto px-4 pb-12">
+    <h2 class="text-100 sm:text-2xl  font-semibold mb-6">Design Services</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Card: Web Design -->
+      <a href="#" class="block">
+        <div class="flex flex-col bg-gray-800 rounded-2xl shadow hover:shadow-lg transition-shadow">
+          <img
+            src="web.png"
+            alt="Web Design workspace"
+            class="h-48 w-full object-cover rounded-t-2xl"
+          />
+          <div class="p-5">
+            <h3 class="text-lg text-white font-semibold">Web Design</h3>
+            <p class="text-white mt-2">
+              Modern, responsive websites tailored to your brand and users.
+            </p>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card: Graphic Design -->
+      <a href="#" class="block">
+        <div class="flex flex-col bg-gray-800 rounded-2xl shadow hover:shadow-lg transition-shadow">
+          <img
+            src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?q=80&w=1200&auto=format&fit=crop"
+            alt="Graphic Design tools"
+            class="h-48 w-full object-cover rounded-t-2xl"
+          />
+          <div class="p-5">
+            <h3 class="text-lg text-white font-semibold">Graphic Design</h3>
+            <p class="text-white mt-2">
+              Logos, brand kits, posters, and visuals that communicate clearly.
+            </p>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card: Interior Design -->
+      <a href="#" class="block">
+        <div class="flex flex-col bg-gray-800 rounded-2xl shadow hover:shadow-lg transition-shadow">
+          <img
+            src="download.png"
+            alt="Interior Design room"
+            class="h-48 w-full object-cover rounded-t-2xl"
+          />
+          <div class="p-5">
+            <h3 class="text-lg text-white font-semibold">Interior Design</h3>
+            <p class="text-white mt-2">
+              Transforming spaces with functional layouts and aesthetic finishes.
+            </p>
+          </div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Section 2: Accessories / Trainings / App Dev -->
+  <section class="max-w-6xl mx-auto px-4 pb-16">
+    <h2 class="text-xl sm:text-2xl font-semibold mb-6">Products & Training</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Card: Selling Accessories -->
+      <a href="#" class="block">
+        <div class="flex flex-col bg-gray-800 rounded-2xl shadow hover:shadow-lg transition-shadow">
+          <img
+            src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=1200&auto=format&fit=crop"
+            alt="Tech accessories"
+            class="h-48 w-full object-cover rounded-t-2xl"
+          />
+          <div class="p-5">
+            <h3 class="text-lg text-white font-semibold">Selling Accessories</h3>
+            <p class="text-white mt-2">
+              Quality peripherals—keyboards, headsets, and gadgets at great prices.
+            </p>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card: Computer Trainings -->
+      <a href="#" class="block">
+        <div class="flex flex-col bg-gray-800 rounded-2xl shadow hover:shadow-lg transition-shadow">
+          <img
+            src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=1200&auto=format&fit=crop"
+            alt="Computer training classroom"
+            class="h-48 w-full object-cover rounded-t-2xl"
+          />
+          <div class="p-5">
+            <h3 class="text-lg text-white font-semibold">Computer Trainings</h3>
+            <p class="text-white mt-2">
+              Hands-on classes: basics to advanced skills in design and coding.
+            </p>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card: App Development -->
+      <a href="#" class="block">
+        <div class="flex flex-col bg-gray-800 rounded-2xl shadow hover:shadow-lg transition-shadow">
+          <img
+            src="app.png"
+            alt="App development on devices"
+            class="h-48 w-full object-cover rounded-t-2xl"
+          />
+          <div class="p-5">
+            <h3 class="text-lg text-white font-semibold">App Development</h3>
+            <p class="text-white mt-2">
+              Scalable mobile and web apps crafted for performance and UX.
+            </p>
+          </div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+    <!-- Full Width Section -->
+<section class="w-full bg-gray-800 py-16">
+    <div class="max-w-4xl mx-auto text-center px-4">
+      <h2 class="text-3xl font-bold text-white mb-4">Ready to Get Started?</h2>
+      <p class="text-blue-100 mb-6">
+        Join us today and take the first step toward building something amazing.
+      </p>
+      <!-- Anchor tag styled as button -->
+      <a href="contact.html"
+         class="inline-block px-6 py-3 text-white bg-gray-500 hover:bg-gray-800 font-medium rounded-lg shadow focus:outline-none focus:ring-4 focus:ring-green-300">
+        Get Started
+      </a>
+    </div>
+  </section>
+  </div>
+
+
+
+  <!-- ,,,,,,,,,,,,,,,,,,,,,,,, footer ,,,,,,,,,,,,,,,,,,,,,, -->
+
+  <section class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">Contact Us</h2>
+  
+      <div class="flex flex-col md:flex-row gap-10">
+  
+        <!-- Right Section: Contact Form -->
+        <div class="flex-1 bg-gray-800 shadow-lg rounded-xl p-6">
+          <form class="space-y-4">
+            <div>
+              <label class="block text-sm font-medium text-white mb-1">Your Name</label>
+              <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" required>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-white mb-1">Your Email</label>
+              <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" required>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-white mb-1">Your Message</label>
+              <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" required></textarea>
+            </div>
+            <button type="submit" class="w-full bg-gray-600 text-black px-6 py-3 rounded-lg justify-center hover:bg-white shadow">
+              Send Message
+            </button>
+          </form>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-gray-200 py-12">
+    <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8">
+      
+      <!-- Contact & Socials -->
+      <div>
+        <h3 class="text-xl font-semibold mb-4">Contact Us</h3>
+        <p class="mb-2">📞 <a href="tel:+2347065196375" class="hover:underline">+234 706 519 6375</a></p>
+        
+        <h4 class="text-lg font-semibold mt-6 mb-3">Follow Us</h4>
+        <div class="flex space-x-4">
+          <!-- Instagram -->
+          <a href="https://instagram.com" target="_blank" class="hover:text-pink-500">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm4.75-.88a1.13 1.13 0 1 1 0 2.25 1.13 1.13 0 0 1 0-2.25z"/>
+            </svg>
+          </a>
+          <!-- Facebook -->
+          <a href="https://facebook.com" target="_blank" class="hover:text-blue-500">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M22 12a10 10 0 1 0-11.6 9.87v-6.99h-2.6V12h2.6V9.8c0-2.57 1.54-3.99 3.9-3.99 1.13 0 2.31.2 2.31.2v2.54h-1.3c-1.28 0-1.68.8-1.68 1.62V12h2.85l-.46 2.88h-2.39v6.99A10 10 0 0 0 22 12"/>
+            </svg>
+          </a>
+          <!-- TikTok -->
+          <a href="https://tiktok.com" target="_blank" class="hover:text-pink-400">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12.7 2h2.1c.2 1 .6 1.9 1.2 2.7.7.9 1.7 1.5 2.8 1.7v2.2c-1.1-.1-2.2-.4-3.2-1v6.9c0 2.2-1.5 4.1-3.5 4.7-2.1.7-4.4-.1-5.7-1.9-1.3-1.7-1.3-4.2-.1-6 1.1-1.7 3.1-2.6 5.1-2.3v2.3c-.7-.2-1.5 0-2.1.4-.6.4-1 1.1-1.1 1.8-.1 1 .3 2.1 1.2 2.6.9.6 2.2.5 3-.3.4-.4.7-1 .7-1.6V2z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+  
+      <!-- Map -->
+      <div>
+        <h3 class="text-xl font-semibold mb-4">Our Location</h3>
+        <div class="rounded-lg overflow-hidden shadow">
+          <iframe 
+            src="https://www.google.com/maps?q=No%203%20Uche%20Street,%20Aba,%20Abia%20State&output=embed" 
+            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+  
+    </div>
+  
+    <!-- Bottom -->
+    <div class="mt-8 text-center text-sm text-gray-400">
+      © 2025 Emmanuel'sDigitalTechnology. All rights reserved.
+    </div>
+  </footer>
+  
+
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/2349137438813" target="_blank" 
+     class="fixed bottom-6 right-6 flex items-center gap-2 bg-green-500 text-white px-4 py-3 rounded-full  shadow-lg hover:bg-green-600 transition-all">
+    <i class="fab fa-whatsapp text-2xl w-full"></i>
+    <span class="hidden sm:inline font-medium">Chat with us</span>
+  </a>
+
+      
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+
+</body>
+</html>
